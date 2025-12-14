@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>MD Mustaqeem | Full Stack Software Developer</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <!-- ================= FOOD EXPRESS IMAGES MODAL ================= -->
+  <div
+    class="modal fade"
+    id="foodExpressModal"
+    tabindex="-1"
+    aria-labelledby="foodExpressModalLabel"
+    aria-hidden="true"
+  >
+    <div
+      class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable"
+    >
+      <div class="modal-content bg-dark text-white">
+        <div class="modal-header border-0">
+          <h5 class="modal-title" id="foodExpressModalLabel">
+            FoodExpress – Project Screenshots
+          </h5>
+          <button
+            type="button"
+            class="btn-close btn-close-white"
+            data-bs-dismiss="modal"
+          ></button>
+        </div>
+
+        <div class="modal-body">
+          <h6 class="image-title text-center font">Home Page</h6>
+          <img
+            src="home.png"
+            class="img-fluid rounded mb-4"
+            alt="FoodExpress Home Page"
+          />
+
+          <h6 class="image-title text-center">Menu Page</h6>
+          <img
+            src="menu.png"
+            class="img-fluid rounded mb-4"
+            alt="FoodExpress Menu Page"
+          />
+
+          <h6 class="image-title text-center">kitchen</h6>
+          <img
+            src="kitchen.png"
+            class="img-fluid rounded mb-4"
+            alt="FoodExpress Cart Page"
+          />
+
+          <h6 class="image-title text-center">Contact</h6>
+          <img
+            src="contact.png"
+            class="img-fluid rounded mb-4"
+            alt="FoodExpress Cart Page"
+          />
+          <h6 class="image-title text-center">Rating</h6>
+          <img
+            src="rating.png"
+            class="img-fluid rounded mb-4"
+            alt="FoodExpress Admin Panel"
+          />
+          <h6 class="image-title text-center">Comment</h6>
+          <img
+            src="comment.png"
+            class="img-fluid rounded mb-4"
+            alt="FoodExpress Admin Panel"
+          />
+          <h6 class="image-title text-center">MyOrder</h6>
+          <img
+            src="myorder.png"
+            class="img-fluid rounded mb-4"
+            alt="FoodExpress Admin Panel"
+          />
+
+          <h6 class="image-title text-center">Admin Panel</h6>
+          <img
+            src="allorder.png"
+            class="img-fluid rounded mb-4"
+            alt="FoodExpress Admin Panel"
+          />
+          <h6 class="image-title text-center">Payment</h6>
+          <img
+            src="payment.png"
+            class="img-fluid rounded mb-4"
+            alt="FoodExpress Admin Panel"
+          />
+          <h6 class="image-title text-center">Menu Add</h6>
+          <img
+            src="menuadd.png"
+            class="img-fluid rounded mb-4"
+            alt="FoodExpress Admin Panel"
+          />
+          <h6 class="image-title text-center">Menu Views</h6>
+          <img
+            src="viewmenu.png"
+            class="img-fluid rounded mb-4"
+            alt="FoodExpress Admin Panel"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+      <div class="container">
+        <!-- Brand -->
+        <a class="navbar-brand brand-logo" href="#">
+          MD <span>Mustaqeem</span>
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link active" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#training">Training</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#certificate">Certificate</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#course">Course</a>
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="btn btn-outline-primary ms-lg-3 mt-2 mt-lg-0"
+                href="#contact"
+              >
+                Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero-split">
+      <!-- LEFT SIDE -->
+      <div class="hero-left">
+        <div class="hero-content">
+          <p class="hero-intro">Hi, I am</p>
+
+          <h1 class="hero-name">
+            MD <br />
+            <span>MUSTAQEEM</span>
+          </h1>
+
+          <p class="hero-role typing"></p>
+
+          <div class="hero-socials">
+            <a href="https://github.com/md-mustaqeem?tab=repositories"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a href="https://www.linkedin.com/in/md9661/"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              href="https://leetcode.com/progress/"
+              target="_blank"
+              class="leetcode-link"
+            >
+              <i class="fas fa-code"></i>
+            </a>
+
+            <a
+              href="https://www.facebook.com/md.mustaqeem.3914207"
+              target="_blank"
+            >
+              <i class="fab fa-facebook"></i>
+            </a>
+
+            <a href="https://www.instagram.com/mustaqeem1584/" target="_blank">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+          <div class="pdd">
+            <a
+              href="My CV.pdf"
+              class="btn btn-outline-light hero-btn resume-btn"
+            >
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE (IMAGE LIKE REFERENCE) -->
+      <div class="hero-right">
+        <div class="hero-image-box">
+          <img src="m.jpg" alt="MD Mustaqeem" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <p class="about-text">
+              I am a Computer Science graduate in progress with practical
+              experience in building real-world web applications using Java and
+              Spring Boot. I have worked on end-to-end development, including
+              backend logic, REST APIs, database design, and basic frontend
+              integration. I focus on writing clean, maintainable code and enjoy
+              learning industry-standard practices to build reliable and
+              scalable software systems.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--================skills=====================-->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <h2 class="section-title text-center">Technical <span>Skills</span></h2>
+
+        <div class="row g-4">
+          <!-- Languages -->
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-category">
+              <h5>Languages</h5>
+              <div class="skill-pills">
+                <span class="core-skill">Java</span>
+                <span>Python</span>
+                <span>C</span>
+                <span>JavaScript</span>
+                <span>SQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-category">
+              <h5>Frontend</h5>
+              <div class="skill-pills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Bootstrap</span>
+                <span>React.js</span>
+                <span>JSP</span>
+              </div>
+            </div>
+          </div>
+          <!-- Backend -->
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-category">
+              <h5>Backend</h5>
+              <div class="skill-pills">
+                <span class="core-skill">Spring Boot</span>
+                <span>REST APIs</span>
+                <span>Microservices</span>
+                <span>JDBC</span>
+                <span>Node.js</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frameworks -->
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-category">
+              <h5>Frameworks</h5>
+              <div class="skill-pills">
+                <span>Spring MVC</span>
+                <span>Spring Security</span>
+                <span>Spring Cloud</span>
+                <span>Hibernate</span>
+                <span>Spring Data JPA</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Databases -->
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-category">
+              <h5>Databases</h5>
+              <div class="skill-pills">
+                <span class="core-skill">MySQL</span>
+                <span>PostgreSQL</span>
+                <span>Oracle</span>
+                <span>NoSQL</span>
+                <span>Joins</span>
+                <span>Indexing</span>
+                <span>Stored Procedures</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cloud -->
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-category">
+              <h5>Cloud</h5>
+              <div class="skill-pills">
+                <span>AWS (EC2, S3)</span>
+                <span class="core-skill">Docker</span>
+                <span>Netlify</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-category">
+              <h5>Tools</h5>
+              <div class="skill-pills">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Maven</span>
+                <span>Postman</span>
+                <span>Jenkins</span>
+                <span>VS Code</span>
+                <span>Eclipse</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Concepts -->
+          <div class="col-md-6 col-lg-4">
+            <div class="skill-category">
+              <h5>Concepts</h5>
+              <div class="skill-pills">
+                <span class="core-skill">Microservices</span>
+                <span>API Gateway</span>
+                <span>JWT</span>
+                <span>MVC Architecture</span>
+                <span>CI/CD Pipelines</span>
+                <span>Unit Testing</span>
+                <span>DSA</span>
+                <span>System Design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div class="col-md-6">
+            <div class="project-card h-100">
+              <div class="project-body">
+                <h5 class="project-title">
+                  FoodExpress – Meal Subscription Platform
+                </h5>
+
+                <p class="project-tech">
+                  <strong>Tech Stack:</strong>
+                  Java, Spring Boot, Hibernate, JPA, JSP, MySQL, JavaScript,
+                  Bootstrap
+                </p>
+
+                <ul class="project-points">
+                  <li>
+                    Designed a meal-subscription system for students, working
+                    users, and professionals, serving
+                    <strong>300+ test users</strong>.
+                  </li>
+                  <li>
+                    Built flexible meal-ordering flows (1-meal, 2-meal, 3-day,
+                    7-day), improving order completion by <strong>20%</strong>.
+                  </li>
+                  <li>
+                    Integrated likes, ratings, comments, and reviews, increasing
+                    user engagement by <strong>40%</strong>.
+                  </li>
+                  <li>
+                    Admin panel with full CRUD operations and delivery-agent
+                    assignment, reducing manual work by <strong>50%</strong>.
+                  </li>
+                  <li>
+                    Added kitchen image upload functionality, boosting user
+                    trust by
+                    <strong>15%</strong>.
+                  </li>
+                </ul>
+
+                <div class="project-actions">
+                  <!-- View Images Button -->
+                  <button
+                    type="button"
+                    class="project-btn btn-success-outline"
+                    data-bs-toggle="modal"
+                    data-bs-target="#foodExpressModal"
+                  >
+                    <i class="fas fa-images"></i>
+                    View Images
+                  </button>
+
+                  <!-- GitHub Button -->
+                  <a
+                    href="https://github.com/md-mustaqeem/FoodExpress-SpringBoot-Web"
+                    target="_blank"
+                    class="project-btn"
+                  >
+                    <i class="fab fa-github"></i>
+                    View on GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6">
+            <div class="project-card h-100">
+              <div class="project-body">
+                <h5 class="project-title">E-Book Management System</h5>
+
+                <p class="project-tech">
+                  <strong>Tech Stack:</strong>
+                  Java, JSP, Servlet, JDBC, MySQL, Apache Tomcat
+                </p>
+
+                <ul class="project-points">
+                  <li>
+                    Built a multi-role e-book marketplace hosting
+                    <strong>1,000+ study materials</strong> including notes,
+                    PDFs, and handwritten content.
+                  </li>
+                  <li>
+                    Implemented secure file handling using JSP, Servlet, JDBC,
+                    and MySQL, reducing invalid uploads by
+                    <strong>30%</strong>.
+                  </li>
+                  <li>
+                    Created admin verification and approval workflows, cutting
+                    review and approval time by <strong>60%</strong>.
+                  </li>
+                  <li>
+                    Added support for both digital and physical orders with
+                    agent assignment, improving delivery efficiency by
+                    <strong>20%</strong>.
+                  </li>
+                  <li>
+                    Implemented role-based access control for users, admins, and
+                    agents to ensure secure operations.
+                  </li>
+                </ul>
+
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/md-mustaqeem/E-Book-Web-Application"
+                    target="_blank"
+                    class="project-btn"
+                  >
+                    <i class="fab fa-github"></i>
+                    View on GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRAINING =================-->
+
+    <section id="training" class="section training-section">
+      <div class="container">
+        <div class="row justify-content-center g-0">
+          <div class="col-lg-8">
+            <h2 class="section-title text-center"><span>Training</span></h2>
+
+            <div class="training-box1">
+              <h4>Java Full Stack Development Training</h4>
+              <p class="training-meta">javaTpoint December 2021 - May 2022</p>
+
+              <ul class="training-list">
+                <li>
+                  Hands-on training in Core Java, JDBC, JSP, Servlets, and
+                  Spring Boot
+                </li>
+                <li>
+                  Developed RESTful APIs and implemented backend business logic
+                </li>
+                <li>
+                  Worked with MySQL for database design and CRUD operations
+                </li>
+                <li>
+                  Built full-stack web applications with basic frontend
+                  integration
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATE ================= -->
+    <section id="certificate" class="section certificate-section">
+      <div class="container">
+        <div class="row g-0">
+          <div class="col-12">
+            <h2 class="section-title text-center">
+              <span>Certificates</span>
+            </h2>
+
+            <div class="training-box">
+              <ul class="training-list">
+                <li>
+                  <strong>Web Development Workshop</strong> – Microsoft Learn
+                  Student Ambassador (2024)
+                </li>
+                <li>
+                  <strong>AI/ML Fundamentals </strong> – — Indian Space Research
+                  Organisation (2024)
+                </li>
+                <li>
+                  <strong>TCS iON Career Edge</strong> – Young Professional
+                  (2025)
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <h2 class="section-title text-center">
+          Education <span>Journey</span>
+        </h2>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="education-timeline">
+              <!-- ===== Education 1 ===== -->
+              <div class="edu-item">
+                <div class="edu-dot"></div>
+
+                <div class="education-card">
+                  <h5 class="edu-degree">
+                    B.Tech in Computer Science & Engineering
+                  </h5>
+
+                  <p class="edu-institute">
+                    Maulana Azad National Urdu University, Hyderabad, India
+                  </p>
+
+                  <div class="edu-meta">
+                    <span class="edu-duration">July 2023 – April 2026</span>
+                    <span class="edu-cgpa">CGPA: 8.2 / 10</span>
+                  </div>
+
+                  <p class="edu-desc">
+                    Studying core computer science subjects such as Data
+                    Structures, Operating Systems, DBMS, and Software
+                    Engineering, with a strong foundation in Java, OOP concepts,
+                    and backend development.
+                  </p>
+                </div>
+              </div>
+
+              <!-- ===== Education 2 ===== -->
+              <div class="edu-item">
+                <div class="edu-dot"></div>
+
+                <div class="education-card">
+                  <h5 class="edu-degree">
+                    Diploma in Computer Science and Engineering
+                  </h5>
+
+                  <p class="edu-institute">
+                    Jamia Millia Islamia, New Delhi, India
+                  </p>
+
+                  <div class="edu-meta">
+                    <span class="edu-duration">January 2019 – March 2022</span>
+                    <span class="edu-cgpa">Percentage: 78%</span>
+                  </div>
+
+                  <p class="edu-desc">
+                    Completed higher secondary education with focus on
+                    Mathematics, Physics, and Computer Science, building strong
+                    analytical and problem-solving skills.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COURSE ================= -->
+    <section id="course" class="section course-section">
+      <div class="container">
+        <div class="row g-0">
+          <div class="col-12">
+            <h2 class="section-title text-center">
+              Relevant <span>Coursework</span>
+            </h2>
+
+            <div class="training-box3">
+              <ul class="training-list">
+                <li>Data Structures & Algorithms</li>
+                <li>Operating Systems</li>
+                <li>Database Management Systems (DBMS)</li>
+                <li>Software Engineering</li>
+                <li>Object-Oriented Programming (OOPs)</li>
+                <li>Computer Network</li>
+                <li>Web Technologies</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 col-md-10 text-center">
+            <h2 class="section-title">
+              <span>Contact</span>
+            </h2>
+
+            <p class="contact-text">
+              Interested in working together or discussing opportunities? Feel
+              free to reach out.
+            </p>
+
+            <div class="contact-details">
+              <p>
+                <strong>Email:</strong>
+                <a href="mailto:mustaqeem20000@gmail.com">
+                  mustaqeem20000@gmail.com
+                </a>
+              </p>
+
+              <p>
+                <strong>LinkedIn:</strong>
+                <a href="https://www.linkedin.com/in/md9661/" target="_blank">
+                  linkedin.com/in/md9661
+                </a>
+              </p>
+
+              <p>
+                <strong>GitHub:</strong>
+                <a href="https://github.com/md-mustaqeem" target="_blank">
+                  github.com/md-mustaqeem
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="text-center p-3 bg-black text-white">
+      © 2025 MD Mustaqeem
+    </footer>
+
+    <script>
+      const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.forEach((l) => l.classList.remove("active"));
+          link.classList.add("active");
+        });
+      });
+    </script>
+
+<!-- here role -->
+<script>
+  const text = "Full Stack Developer";
+  let i = 0;
+  const el = document.querySelector(".typing");
+
+  function typeEffect() {
+    if (i < text.length) {
+      el.textContent += text.charAt(i);
+      i++;
+      setTimeout(typeEffect, 80);
+    }
+  }
+  typeEffect();
+</script>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
